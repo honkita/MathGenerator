@@ -6,15 +6,13 @@ from Quadratic import Quadratic
 from RationalLowerNumerator import RationalLowerNumerator
 from RationalSame import RationalSame
 from Trig import Trig
+from Expansion import Expansion
 from typing import final
 
 
 ## Modify this to add or remove types of questions or change the number of questions generated
 questions = [
-    (Quadratic, 100), 
-    (RationalLowerNumerator, 100), 
-    (RationalSame, 100),
-    (Trig, 100)
+    (Expansion, 10)
     ]
 
 ## Do NOT modify any of the variables labeled with final. These are needed for Latex generation
